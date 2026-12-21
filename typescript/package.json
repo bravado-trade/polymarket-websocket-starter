@@ -1,0 +1,23 @@
+{
+  "name": "polymarket-websocket-starter",
+  "version": "1.0.0",
+  "private": true,
+  "description": "TypeScript starter for Bravado's unified live order-book WebSocket (Polymarket, Kalshi, Predict.fun)",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "stream": "node stream_orderbook.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@types/ws": "^8.18.0",
+    "typescript": "^5.9.0"
+  },
+  "license": "MIT"
+}
