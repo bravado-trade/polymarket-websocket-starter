@@ -46,7 +46,7 @@ Polymarket historical L2 order-book extracts are scoped with the Bravado team ([
 ## Quickstart (Python)
 
 ```bash
-git clone https://github.com/bravadotrade/polymarket-websocket-starter
+git clone https://github.com/bravado-trade/polymarket-websocket-starter
 cd polymarket-websocket-starter/python
 python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
